@@ -1,0 +1,30 @@
+{
+  "name": "metromitra-pune",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "MetroMitra Pune — Multimodal Marathi/Hindi/English AI Co-Pilot & Last-Mile Companion for Pune Metro built with Google AI Studio (Gemini 3.8 Flash).",
+  "scripts": {
+    "dev": "concurrently -n API,WEB -c cyan,magenta \"node server/index.js\" \"vite\"",
+    "dev:web": "vite",
+    "dev:api": "node server/index.js",
+    "build": "vite build",
+    "build:apk": "vite build && node scripts/prepare-apk.mjs",
+    "preview": "vite preview",
+    "start": "node server/index.js"
+  },
+  "dependencies": {
+    "@google/genai": "^2.3.0",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "lucide-react": "^0.475.0",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.3.4",
+    "concurrently": "^9.1.2",
+    "vite": "^6.0.11"
+  }
+}
